@@ -1,8 +1,6 @@
-# Level IDs
-
 This is a list of all level IDs.
 
-## Uncategorized
+# Uncategorized
 
 | Level             | ID  |
 | ----------------- | --- |
@@ -11,7 +9,7 @@ This is a list of all level IDs.
 | Start Screen      | 224 |
 | Blacklist Zero    | 204 |
 
-## Story Missions
+# Story Missions
 
 | Level                | ID  |
 | -------------------- | --- |
@@ -27,7 +25,7 @@ This is a list of all level IDs.
 | LNG Terminal         | 254 |
 | Site F               | 171 |
 
-## Grim Missions
+# Grim Missions
 
 | Level               | ID  |
 | ------------------- | --- |
@@ -36,7 +34,7 @@ This is a list of all level IDs.
 | Hacker's Den        | 47  |
 | Billionaire's Yacht | 49  |
 
-## Kobin Missions
+# Kobin Missions
 
 | Level              | ID  |
 | ------------------ | --- |
@@ -45,7 +43,7 @@ This is a list of all level IDs.
 | Blood Diamond Mine | 99  |
 | Dead Cost          | 125 |
 
-## Charlie Missions
+# Charlie Missions
 
 | Level             | ID  |
 | ----------------- | --- |
@@ -54,7 +52,7 @@ This is a list of all level IDs.
 | Egyptian Embassy  | 196 |
 | Russian Embassy   | 218 |
 
-## Briggs Missions
+# Briggs Missions
 
 | Level              | ID  |
 | ------------------ | --- |
@@ -63,7 +61,7 @@ This is a list of all level IDs.
 | Voron Station      | 141 |
 | Abandoned City     | 147 |
 
-## SvM Maps
+# SvM Maps
 
 | Level                | ID  |
 | -------------------- | --- |
